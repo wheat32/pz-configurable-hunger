@@ -1,0 +1,45 @@
+VERSION = 1,
+
+option ConfigurableHunger.HungerRate
+{
+    type = integer,
+    min = 1,
+    max = 1000,
+    default = 100,
+    page = ConfigurableHunger,
+    translation = ConfigurableHunger_HungerRate,
+}
+
+option ConfigurableHunger.HungerOnlyWhileAsleep
+{
+    type = boolean,
+    default = false,
+    page = ConfigurableHunger,
+    translation = ConfigurableHunger_HungerOnlyWhileAsleep,
+}
+
+option ConfigurableHunger.DisableHunger
+{
+    type = boolean,
+    default = false,
+    page = ConfigurableHunger,
+    translation = ConfigurableHunger_DisableHunger,
+}
+
+option ConfigurableHunger.FullStatus
+{
+    type = enum,
+    numValues = 4,
+    default = 1,
+    page = ConfigurableHunger,
+    translation = ConfigurableHunger_FullStatus,
+    valueTranslation = ConfigurableHunger_FullStatus,
+}
+
+option ConfigurableHunger.DisableFoodSpawns
+{
+    type = boolean,
+    default = false,
+    page = ConfigurableHunger,
+    translation = ConfigurableHunger_DisableFoodSpawns,
+}

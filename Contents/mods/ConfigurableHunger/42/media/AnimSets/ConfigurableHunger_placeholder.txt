@@ -1,0 +1,1 @@
+Placeholder: Configurable Hunger has no animations. This file stops the game logging an error about a missing folder.

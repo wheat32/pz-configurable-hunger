@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e3e8e6"/><stop offset="0.55" stop-color="#aab4b1"/>
+      <stop offset="1" stop-color="#7c8784"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9b5f33"/><stop offset="1" stop-color="#5f3518"/>
+    </linearGradient>
+    <linearGradient id="plateRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf7ea"/><stop offset="1" stop-color="#c9c1a7"/>
+    </linearGradient>
+    <radialGradient id="plateWell" cx="0.45" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#f3eedd"/><stop offset="1" stop-color="#d4ccb2"/>
+    </radialGradient>
+    <linearGradient id="slow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#4f9a2a"/><stop offset="1" stop-color="#8fd650"/>
+    </linearGradient>
+    <radialGradient id="hub" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#f2be4c"/><stop offset="1" stop-color="#b8741d"/>
+    </radialGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#3b4636"/><stop offset="1" stop-color="#121611"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd650"/><stop offset="1" stop-color="#4f9a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <text x="256" y="66" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="42" letter-spacing="6" fill="#000" fill-opacity="0.55" transform="translate(0 4)">CONFIGURABLE</text><text x="256" y="66" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="42" letter-spacing="6" fill="#ece6d2">CONFIGURABLE</text>
+  <text x="256" y="136" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="78" letter-spacing="6" fill="#000" fill-opacity="0.55" transform="translate(0 4)">HUNGER</text><text x="256" y="136" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="78" letter-spacing="6" fill="#ece6d2">HUNGER</text>
+  <g transform="translate(256 300) scale(1.18) translate(-128 -134)">
+    <g transform="rotate(-42 128 128)"><g stroke="#141716" stroke-width="10" stroke-linejoin="round"><rect x="107" y="8" width="7" height="58" rx="3.5" fill="#141716"/><rect x="117" y="8" width="7" height="58" rx="3.5" fill="#141716"/><rect x="132" y="8" width="7" height="58" rx="3.5" fill="#141716"/><rect x="142" y="8" width="7" height="58" rx="3.5" fill="#141716"/>
+      <path fill="#141716" d="M 107,52 L 149,52 L 149,62 C 149,80 140,90 136,98 L 120,98
+        C 116,90 107,80 107,62 Z"/>
+      <rect x="119" y="92" width="18" height="150" rx="9" fill="#141716"/></g><rect x="107" y="8" width="7" height="58" rx="3.5" fill="url(#steel)"/><rect x="117" y="8" width="7" height="58" rx="3.5" fill="url(#steel)"/><rect x="132" y="8" width="7" height="58" rx="3.5" fill="url(#steel)"/><rect x="142" y="8" width="7" height="58" rx="3.5" fill="url(#steel)"/>
+      <path fill="url(#steel)" d="M 107,52 L 149,52 L 149,62 C 149,80 140,90 136,98 L 120,98
+        C 116,90 107,80 107,62 Z"/>
+      <rect x="119" y="92" width="18" height="150" rx="9" fill="url(#steel)"/></g>
+    <g transform="rotate(42 128 128)"><g stroke="#141716" stroke-width="10" stroke-linejoin="round"><path fill="#141716" d="M 119,112 L 119,40 C 119,20 128,8 140,4 L 140,112 Z"/><rect x="117" y="108" width="24" height="134" rx="10" fill="#141716"/></g><path fill="url(#steel)" d="M 119,112 L 119,40 C 119,20 128,8 140,4 L 140,112 Z"/><path d="M 136,14 C 132,30 132,70 132,108" stroke="#f4f7f6" stroke-opacity="0.6" stroke-width="3" fill="none"/><rect x="117" y="108" width="24" height="134" rx="10" fill="url(#wood)"/><circle cx="129" cy="150" r="3.5" fill="#d9dedc"/><circle cx="129" cy="196" r="3.5" fill="#d9dedc"/></g>
+    
+    <circle cx="128" cy="134" r="84" fill="url(#plateRim)" stroke="#141716" stroke-width="10"/>
+    <circle cx="128" cy="134" r="64" fill="url(#plateWell)" stroke="#a49d88" stroke-width="3"/>
+    <path d="M 56.58,108.01 A 76,76 0 0,1 153.99,62.58" stroke="#ffffff" stroke-opacity="0.7" stroke-width="5"
+          stroke-linecap="round" fill="none"/>
+    <path d="M 88.16,157.00 A 46,46 0 1,1 167.84,157.00" stroke="#141716" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M 88.16,157.00 A 46,46 0 0,1 97.52,99.55" stroke="url(#slow)" stroke-width="15" fill="none"/><path d="M 99.36,98.00 A 46,46 0 0,1 156.64,98.00" stroke="#e7c34a" stroke-width="15" fill="none"/><path d="M 158.48,99.55 A 46,46 0 0,1 167.84,157.00" stroke="#d9542f" stroke-width="15" fill="none"/><circle cx="88.16" cy="157.00" r="7.5" fill="#4f9a2a"/><circle cx="167.84" cy="157.00" r="7.5" fill="#d9542f"/>
+    <path d="M 78.27,128.77 L 127.06,142.95 L 141.92,135.46 L 128.94,125.05 Z" fill="#f3efe2" stroke="#141716" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="128" cy="134" r="11" fill="url(#hub)" stroke="#141716" stroke-width="5"/></g>
+  <text x="256" y="484" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="22" letter-spacing="4"
+        fill="#bdb7a2">HUNGER RATE 1% – 1000% · OR OFF</text>
+</svg>

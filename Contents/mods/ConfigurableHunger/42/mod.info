@@ -1,0 +1,8 @@
+name=Configurable Hunger
+id=ConfigurableHunger
+poster=poster.png
+icon=icon.png
+author=Nick
+modversion=1.0.0
+versionMin=42.22.0
+description=Choose how fast you get hungry, from 1% to 1000% of normal, or turn hunger off. Calories burn at the same rate, so your weight stays steady. Optionally, only get hungry while you sleep. With hunger off, you can keep the Full moodle always on (hidden or shown), as in vanilla, or never. An optional setting, off by default, stops food from spawning at all. Everything is in sandbox options.

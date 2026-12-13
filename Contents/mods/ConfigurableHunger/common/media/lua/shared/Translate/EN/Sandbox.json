@@ -1,0 +1,17 @@
+{
+    "Sandbox_ConfigurableHunger": "Configurable Hunger",
+    "Sandbox_ConfigurableHunger_HungerRate": "Hunger Rate (%%)",
+    "Sandbox_ConfigurableHunger_HungerRate_tooltip": "How fast you get hungry, as a percentage of normal, from 1 to 1000.\\n100 is vanilla. 50 is half as fast, so a meal lasts twice as long. 1 is a hundred times slower and 1000 is ten times faster.\\nCalories burn and the Full moodle wears off at the same rate, so eating when you're hungry keeps your weight steady.\\nStacks with the Stats Decrease setting. Ignored while hunger is disabled.",
+    "Sandbox_ConfigurableHunger_HungerOnlyWhileAsleep": "Only Get Hungry While Sleeping",
+    "Sandbox_ConfigurableHunger_HungerOnlyWhileAsleep_tooltip": "While you're awake, you don't get any hungrier. You only get hungrier while you sleep, at the Hunger Rate above.\\nSleep makes you hungry about a tenth as fast as being awake, so expect to need far less food each day. Raise the Hunger Rate if you want more.\\nCalories, fat and protein still burn at the Hunger Rate, but never drop below healthy levels, so you don't lose weight or Strength and Fitness XP from rarely being hungry. Overeating can still put weight on.\\nIf you never sleep, you never get hungry. Multiplayer servers don't allow sleeping unless their SleepAllowed setting is turned on.\\nIgnored while hunger is disabled.",
+    "Sandbox_ConfigurableHunger_DisableHunger": "Disable Hunger",
+    "Sandbox_ConfigurableHunger_DisableHunger_tooltip": "You never get hungry and never starve.\\nCalories, fat and protein never drop below healthy levels, so you don't lose weight and your Strength and Fitness XP isn't reduced. Overeating can still put weight on.\\nYou can still eat, for happiness, boredom or the Full moodle. The next option sets how the Full moodle works.",
+    "Sandbox_ConfigurableHunger_FullStatus": "Full Status (When Hunger Is Disabled)",
+    "Sandbox_ConfigurableHunger_FullStatus_tooltip": "Only used while hunger is disabled. The green Full moodle comes from eating while you're full, and speeds up healing while it lasts.\\nAlways Full, Hidden: always Well Fed, a level the game doesn't show. You can still eat.\\nAlways Full, Shown: always Stuffed, so the moodle stays on screen. As in vanilla, you can't eat or drink anything filling while stuffed.\\nOnly After Eating: as in vanilla.\\nNever: no Full moodle, and no healing bonus from food.",
+    "Sandbox_ConfigurableHunger_FullStatus_option1": "Always Full, Hidden",
+    "Sandbox_ConfigurableHunger_FullStatus_option2": "Always Full, Shown (Can't Eat)",
+    "Sandbox_ConfigurableHunger_FullStatus_option3": "Only After Eating",
+    "Sandbox_ConfigurableHunger_FullStatus_option4": "Never",
+    "Sandbox_ConfigurableHunger_DisableFoodSpawns": "Disable Food Spawns",
+    "Sandbox_ConfigurableHunger_DisableFoodSpawns_tooltip": "NOT RECOMMENDED unless you want no food whatsoever.\\nNo food spawns in buildings, fridges, vending machines, vehicles, zombies or world stories, and none can be foraged (berries, mushrooms, insects and worms included). That's everything in the Food category, soda, juice, milk, beer, wine and spirits too. Water and water ration cans still spawn.\\nYou can still farm, fish, trap, hunt and cook. Food that has already spawned stays.\\nFor less food rather than none, lower the game's Perishable Food and Non-Perishable Food loot settings instead."
+}
