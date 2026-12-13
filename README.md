@@ -1,3 +1,5 @@
+<img src="Contents/mods/ConfigurableHunger/42/icon.png" alt="Configurable Hunger icon" width="64" height="64">
+
 # Configurable Hunger
 
 A Project Zomboid (Build 42) mod that lets you choose how fast you get hungry, or turn hunger off.
@@ -66,34 +68,3 @@ The icon, poster and Workshop preview are drawn by `art/make_art.py` (needs Pyth
 ```bash
 python3 art/make_art.py
 ```
-
-## Publishing to the Steam Workshop
-
-The repository root is laid out as a Workshop item folder: `workshop.txt` (title, description, tags, visibility), `preview.png` (512×512, under 1 MB) and `Contents/mods/ConfigurableHunger`. Only `Contents/` and `preview.png` are uploaded. The game refuses `.sh`, `.zip`, `.exe` and similar files inside `Contents/`.
-
-Before the first upload:
-
-1. Accept the [Steam Workshop legal agreement](https://steamcommunity.com/sharedfiles/workshoplegalagreement) if you haven't already. Until you do, your items stay hidden from everyone else.
-2. Commit your work, so the upload matches a commit.
-
-To upload:
-
-1. Link the repository into the game's Workshop folder. The game also loads mods from there, so remove the local-testing link first to avoid two copies of the same mod:
-
-   ```bash
-   rm ~/Zomboid/mods/ConfigurableHunger
-   ```
-
-   ```bash
-   ln -s "$PWD" ~/Zomboid/Workshop/ConfigurableHunger
-   ```
-
-2. Start Project Zomboid through Steam. On the main menu, choose **Workshop**, then **Create and update items**.
-3. Pick **ConfigurableHunger** from the list of item folders.
-4. Check the title, description, tags, visibility and preview image. They come from `workshop.txt` and `preview.png`. Choose **Hidden** or **Unlisted** if you want to look the page over before anyone else can find it.
-5. When asked whether this is a new or existing item, choose **This is a new workshop item**.
-6. Optionally add change notes, then click **Upload to Steam Workshop now!** and confirm.
-7. When it finishes, click **Open Steam Overlay to this item** to see the page. Add screenshots there if you like, and switch visibility to Public when you're happy.
-8. The game writes the new Workshop ID into `workshop.txt` as an `id=` line. Commit that file. Server admins need both the Workshop ID and the mod ID (`ConfigurableHunger`), so add a line with each to the end of the description in `workshop.txt` and upload again.
-
-To publish an update later, bump `modversion` in `Contents/mods/ConfigurableHunger/42/mod.info`, commit, and repeat steps 2 to 7. Because `workshop.txt` now has the ID, the game updates the existing item. Write change notes so subscribers know what changed.
