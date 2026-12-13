@@ -1,4 +1,4 @@
-<img src="Contents/mods/ConfigurableHunger/42/icon.png" alt="Configurable Hunger icon" width="64" height="64">
+<p align="center"><img src="art/icon.png" width="128" alt="Configurable Hunger icon: a plate with a hunger dial turned down to slow, in front of a crossed fork and knife"></p>
 
 # Configurable Hunger
 

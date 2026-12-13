@@ -8,6 +8,7 @@ renders the PNGs the game and the Workshop use with rsvg-convert:
   Contents/mods/ConfigurableHunger/42/icon.png    64x64, mod list (drawn about 28 px tall)
   Contents/mods/ConfigurableHunger/42/poster.png  512x512, the mod's page in the Mods menu
   preview.png                                     512x512, the Steam Workshop page
+  art/icon.png                                    256x256, for the README (not shipped)
 
 Run from anywhere: python3 art/make_art.py
 """
@@ -191,3 +192,4 @@ if __name__ == "__main__":
     render("icon.svg", icon_svg(), os.path.join(MOD, "icon.png"), 64)
     render("poster.svg", poster_svg(), os.path.join(MOD, "poster.png"), 512)
     render("poster.svg", poster_svg(), os.path.join(REPO, "preview.png"), 512)
+    render("icon.svg", icon_svg(), os.path.join(ART, "icon.png"), 256)
